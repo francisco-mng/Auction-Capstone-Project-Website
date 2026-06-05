@@ -27,7 +27,7 @@ This project is an **ASP.NET WebForms (.NET Framework 4.7.2)** application.
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/your-username/your-repo-name.git
+git clone https://github.com/francisco-mng/Auction-Capstone-Project-Website.git
 ```
 
 ### 2. Open the Project
